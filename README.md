@@ -2,7 +2,7 @@
 
 SolviTask is a custom Odoo 17 module for running a small plumbing and heating business. Customers submit service requests, managers turn them into jobs and assign plumbers, plumbers log their work, and every job moves through a clear pipeline from *New* to *Paid & Closed*.
 
-It was built as an internship project and is intended for a dedicated Odoo database.
+It was built as an experimental project and is intended for a dedicated Odoo database.
 
 ---
 
